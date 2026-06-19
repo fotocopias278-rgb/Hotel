@@ -1,0 +1,29 @@
+# Dependencias
+/vendor/
+
+# Variables de entorno y configuración local
+.env
+.env.local
+config/local.php
+
+# Logs y caché
+*.log
+/logs/
+*.cache
+
+# Node modules (si aplica)
+/node_modules/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales de editores
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Archivos subidos (privados)
+/uploads/private/
